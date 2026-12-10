@@ -290,7 +290,7 @@ export default function AssessmentPage() {
         </Card>
 
         {/* Action Buttons */}
-        <div className="flex gap-4 no-print">
+        <div className="flex flex-col gap-3 sm:flex-row sm:gap-4 no-print">
           <Button onClick={handleSaveAssessment} className="flex-1" size="lg">
             <Save className="h-4 w-4 mr-2" />
             Save Assessment
