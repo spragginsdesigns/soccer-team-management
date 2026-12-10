@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { ConvexClientProvider } from "./ConvexClientProvider";
@@ -9,9 +9,29 @@ import { ThemeProvider } from "@/components/theme-provider";
 
 const inter = Inter({ subsets: ["latin"] });
 
+const DESCRIPTION =
+  "Team management for youth soccer coaches: player skill assessments, rosters, schedules and team messaging, on phone or desktop.";
+
 export const metadata: Metadata = {
-  title: "FormUp",
-  description: "Track your team's development throughout the season",
+  metadataBase: new URL("https://soccer-team-management-umber.vercel.app"),
+  title: {
+    default: "FormUp: player development for youth soccer coaches",
+    template: "%s · FormUp",
+  },
+  description: DESCRIPTION,
+  openGraph: {
+    title: "FormUp: player development for youth soccer coaches",
+    description: DESCRIPTION,
+    siteName: "FormUp",
+    type: "website",
+  },
+  twitter: { card: "summary_large_image" },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#121212",
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({
