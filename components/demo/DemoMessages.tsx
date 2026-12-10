@@ -19,9 +19,9 @@ export function DemoMessages() {
   return (
     <section
       aria-labelledby="demo-messages-heading"
-      className="grid overflow-hidden rounded-xl border bg-card md:grid-cols-[260px_1fr]"
+      className="grid grid-cols-[minmax(0,1fr)] overflow-hidden rounded-xl border bg-card md:grid-cols-[260px_minmax(0,1fr)]"
     >
-      <div className="border-b md:border-b-0 md:border-r">
+      <div className="min-w-0 border-b md:border-b-0 md:border-r">
         <h2 id="demo-messages-heading" className="border-b px-4 py-3 font-semibold">
           Messages
         </h2>
