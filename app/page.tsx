@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { useConvexAuth, useQuery } from "convex/react";
 import { api } from "@/convex/_generated/api";
 import TeamManager from "./TeamManager";
-import { SignInForm } from "@/components/auth/SignInForm";
+import { LandingPage } from "@/components/landing/LandingPage";
 import { DashboardLayout } from "@/components/layout/DashboardLayout";
 import { Loader2 } from "lucide-react";
 
@@ -49,7 +49,7 @@ function AuthenticatedContent() {
   }
 
   if (!isAuthenticated) {
-    return <SignInForm />;
+    return <LandingPage />;
   }
 
   // Still loading profile

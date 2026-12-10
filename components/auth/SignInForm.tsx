@@ -9,7 +9,12 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Trophy, Loader2 } from "lucide-react";
 import { toast } from "sonner";
 
-export function SignInForm() {
+interface SignInFormProps {
+  /** Render just the card (inside the landing page) instead of a full-screen page. */
+  isEmbedded?: boolean;
+}
+
+export function SignInForm({ isEmbedded = false }: SignInFormProps) {
   const { signIn } = useAuthActions();
   const [flow, setFlow] = useState<"signIn" | "signUp">("signIn");
   const [isLoading, setIsLoading] = useState(false);
@@ -33,7 +38,13 @@ export function SignInForm() {
   };
 
   return (
-    <div className="min-h-screen bg-background flex items-center justify-center p-4">
+    <div
+      className={
+        isEmbedded
+          ? "flex justify-center"
+          : "min-h-screen bg-background flex items-center justify-center p-4"
+      }
+    >
       <Card className="w-full max-w-md">
         <CardHeader className="text-center">
           <div className="flex items-center justify-center gap-2 mb-2">
