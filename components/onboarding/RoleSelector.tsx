@@ -88,7 +88,7 @@ export function RoleSelector({ onComplete }: RoleSelectorProps) {
     <div className="min-h-screen flex items-center justify-center p-4 bg-background">
       <div className="w-full max-w-4xl">
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-bold text-foreground mb-2">Welcome to TeamPro</h1>
+          <h1 className="text-3xl font-bold text-foreground mb-2">Welcome to FormUp</h1>
           <p className="text-muted-foreground">
             Select your role to get started
           </p>
